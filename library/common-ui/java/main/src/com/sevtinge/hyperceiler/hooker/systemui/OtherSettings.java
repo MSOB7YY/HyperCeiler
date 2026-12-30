@@ -19,6 +19,7 @@
 package com.sevtinge.hyperceiler.hooker.systemui;
 
 import static com.sevtinge.hyperceiler.hook.utils.devicesdk.MiDeviceAppUtilsKt.isPad;
+import static com.sevtinge.hyperceiler.hook.utils.devicesdk.SystemSDKKt.isAndroidVersion;
 import static com.sevtinge.hyperceiler.hook.utils.devicesdk.SystemSDKKt.isHyperOSVersion;
 import static com.sevtinge.hyperceiler.hook.utils.devicesdk.SystemSDKKt.isMoreAndroidVersion;
 import static com.sevtinge.hyperceiler.hook.utils.devicesdk.SystemSDKKt.isMoreHyperOSVersion;
@@ -82,6 +83,9 @@ public class OtherSettings extends DashboardFragment
         mShowPctBlur = findPreference("prefs_key_system_showpct_use_blur");
 
         mDisableInfinitymodeGesture.setVisible(isPad());
+
+        final boolean isScreenCornersSupported = isAndroidVersion(34) && !isPad();
+        findPreference("prefs_key_system_ui_screen_corners").setVisible(isScreenCornersSupported);
 
         if (isMoreHyperOSVersion(2f)) {
             if (isMoreSmallVersion(200, 2f)) {

@@ -911,6 +911,9 @@
     <string name="system_ui_control_center_zen_fix">DND mode fix</string>
     <string name="system_ui_control_center_zen_fix_desc">Fix some devices still ring when in DND mode</string>
     <string name="system_ui_other_title">Others</string>
+    <string name="system_ui_screen_corners_title">Screen corners</string>
+    <string name="system_ui_screen_corner_radius_top">Top corner radius</string>
+    <string name="system_ui_screen_corner_radius_bottom">Bottom corner radius</string>
     <string name="system_ui_disable_volume">AOSP volume bar</string>
     <string name="system_ui_disable_power">AOSP power menu</string>
     <string name="system_ui_disable_volume_desc">Modifications to the volume bar of HyperOS cannot be applied to the AOSP volume bar</string>

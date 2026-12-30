@@ -52,6 +52,34 @@
 
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="prefs_key_system_ui_screen_corners"
+        android:title="@string/system_ui_screen_corners_title">
+
+        <SeekBarPreferenceCompat
+            android:key="prefs_key_system_ui_screen_corner_radius_top"
+            android:title="@string/system_ui_screen_corner_radius_top"
+            app:defaultValue="0"
+            app:defaultValueTitle="@string/array_default"
+            app:format="%s px"
+            app:maxValue="150"
+            app:minValue="0"
+            app:showSeekBarValue="true"
+            app:stepValue="1" />
+
+        <SeekBarPreferenceCompat
+            android:key="prefs_key_system_ui_screen_corner_radius_bottom"
+            android:title="@string/system_ui_screen_corner_radius_bottom"
+            app:defaultValue="0"
+            app:defaultValueTitle="@string/array_default"
+            app:format="%s px"
+            app:maxValue="150"
+            app:minValue="0"
+            app:showSeekBarValue="true"
+            app:stepValue="1" />
+
+    </PreferenceCategory>
+
     <PreferenceCategory android:title="@string/system_ui_others_pct_title">
         <fan.preference.DropDownPreference
             android:defaultValue="0"

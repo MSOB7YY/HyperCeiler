@@ -91,6 +91,7 @@ import com.sevtinge.hyperceiler.hook.module.hook.systemui.other.DisableMiuiMulti
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.other.MonetThemeOverlay;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.other.NotificationFreeform;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.other.RemoveMiuiMultiWinSwitch;
+import com.sevtinge.hyperceiler.hook.module.hook.systemui.other.ScreenCornerRadius;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.other.ToastBlur;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.other.VolumeTimerValuesHook;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.plugin.NewPluginHelperKt;
@@ -276,6 +277,7 @@ public class SystemUIU extends BaseModule {
         initHook(new UiLockApp(), mPrefsMap.getBoolean("system_framework_guided_access"));
         initHook(new NotificationFix(), mPrefsMap.getBoolean("system_ui_other_notification_fix"));
         initHook(new BrightnessPct(), mPrefsMap.getBoolean("system_showpct_title"));
+        initHook(new ScreenCornerRadius(), mPrefsMap.getInt("system_ui_screen_corner_radius_top", 0) > 0 || mPrefsMap.getInt("system_ui_screen_corner_radius_bottom", 0) > 0);
         initHook(DisableMiuiMultiWinSwitch.INSTANCE, mPrefsMap.getBoolean("system_ui_disable_miui_multi_win_switch"));
         initHook(RemoveMiuiMultiWinSwitch.INSTANCE, mPrefsMap.getBoolean("system_ui_remove_miui_multi_win_switch"));
         initHook(DisableInfinitymodeGesture.INSTANCE, mPrefsMap.getBoolean("system_ui_disable_infinitymode_gesture"));
