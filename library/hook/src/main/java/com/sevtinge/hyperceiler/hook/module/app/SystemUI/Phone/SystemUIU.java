@@ -104,6 +104,7 @@ import com.sevtinge.hyperceiler.hook.module.hook.systemui.statusbar.Notification
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.statusbar.SelectiveHideIconForAlarmClock;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.statusbar.clock.DisableAnim;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.statusbar.clock.FixColor;
+import com.sevtinge.hyperceiler.hook.module.hook.systemui.statusbar.clock.FixFakeClock;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.statusbar.clock.StatusBarClockNew;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.statusbar.icon.all.BatteryStyle;
 import com.sevtinge.hyperceiler.hook.module.hook.systemui.statusbar.icon.all.DataSaverIcon;
@@ -195,6 +196,7 @@ public class SystemUIU extends BaseModule {
         initHook(StatusBarClockNew.INSTANCE, mPrefsMap.getBoolean("system_ui_statusbar_clock_all_status_enable"));
         initHook(new DisableAnim(), mPrefsMap.getBoolean("system_ui_disable_clock_anim"));
         initHook(new FixColor(), mPrefsMap.getBoolean("system_ui_statusbar_clock_fix_color"));
+        initHook(new FixFakeClock(), isHyperOSVersion(1f) && (mPrefsMap.getBoolean("system_ui_statusbar_clock_all_status_enable") || mPrefsMap.getBoolean("system_ui_disable_clock_anim")));
 
         // initHook(new DisplayHardwareDetailForHyper(), true);
 
