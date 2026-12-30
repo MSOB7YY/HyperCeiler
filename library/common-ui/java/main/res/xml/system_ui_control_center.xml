@@ -154,6 +154,11 @@
             android:key="prefs_key_system_ui_control_center_statusbar_blur"
             android:title="@string/system_ui_control_center_statusbar_blur" />
 
+        <SwitchPreference
+            android:defaultValue="false"
+            android:key="prefs_key_system_ui_control_center_stock_shade_blur"
+            android:title="@string/system_ui_control_center_stock_shade_blur" />
+
         <fan.preference.DropDownPreference
             android:defaultValue="0"
             android:key="prefs_key_system_ui_control_center_hide_operator"

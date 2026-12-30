@@ -878,6 +878,7 @@
     <string name="system_ui_control_center_mute_visible_notice_desc">When the screen is on, the pop-up notification won\'t play the alert sound.</string>
     <string name="system_ui_control_center_rounded_rect">Rounded rectangle tile</string>
     <string name="system_ui_control_center_statusbar_blur">Force background blur</string>
+    <string name="system_ui_control_center_stock_shade_blur">Use stock Android blur</string>
     <string name="system_ui_control_center_rounded_rect_radius">Rounded radius</string>
     <string name="system_ui_control_center_fix_tiles_list">Unlock hidden control center tiles</string>
     <string name="system_ui_shade_header_gradient_blur">Blur the top of control center and Notification shade</string>

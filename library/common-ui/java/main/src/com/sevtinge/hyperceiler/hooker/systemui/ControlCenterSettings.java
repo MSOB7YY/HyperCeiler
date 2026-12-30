@@ -18,6 +18,8 @@
  */
 package com.sevtinge.hyperceiler.hooker.systemui;
 
+import static com.sevtinge.hyperceiler.hook.utils.devicesdk.MiDeviceAppUtilsKt.isPad;
+import static com.sevtinge.hyperceiler.hook.utils.devicesdk.SystemSDKKt.isAndroidVersion;
 import static com.sevtinge.hyperceiler.hook.utils.devicesdk.SystemSDKKt.isMoreAndroidVersion;
 import static com.sevtinge.hyperceiler.hook.utils.devicesdk.SystemSDKKt.isMoreHyperOSVersion;
 
@@ -67,6 +69,9 @@ public class ControlCenterSettings extends DashboardFragment {
 
         mNotifrowMenu = findPreference("prefs_key_system_ui_control_center_notifrowmenu");
         mAllFocus = findPreference("prefs_key_system_ui_unlock_all_focus");
+
+        final boolean isStockShadeBlurSupported = isAndroidVersion(34) && !isPad();
+        findPreference("prefs_key_system_ui_control_center_stock_shade_blur").setVisible(isStockShadeBlurSupported);
 
         mExpandNotification.setOnPreferenceClickListener(
                 preference -> {
